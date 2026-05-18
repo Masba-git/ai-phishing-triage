@@ -1,0 +1,16 @@
+{
+  "_default": {
+    "1": {
+      "analysis_id": "c16cd7b6-dcc6-4b15-b36d-e527e4a966f4",
+      "analyst_note": null,
+      "analyst_override": null,
+      "record_id": "a21eca6e-22cf-4a57-8133-214bd5dccbb0",
+      "risk_score": 0.0,
+      "sender": null,
+      "subject": null,
+      "timestamp": "2026-05-18T10:12:56.729596+00:00",
+      "triage_status": "safe",
+      "verdict": "Safe"
+    }
+  }
+}

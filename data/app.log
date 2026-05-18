@@ -1,0 +1,9 @@
+2026-05-18 16:00:40 | INFO | backend.main:lifespan:27 — ============================================================
+2026-05-18 16:00:40 | INFO | backend.main:lifespan:28 — AI Phishing Triage System — Starting up
+2026-05-18 16:00:40 | INFO | backend.main:lifespan:29 — ============================================================
+2026-05-18 16:00:47 | INFO | backend.services.inference:_load:83 — Model loaded: LogisticRegression | accuracy=1.0 | trained_at=2026-05-18T09:56:41.771027+00:00
+2026-05-18 16:00:47 | INFO | backend.main:lifespan:34 — ML model loaded successfully at startup
+2026-05-18 16:12:56 | INFO | backend.services.analyzer:analyze_email:46 — Starting analysis [c16cd7b6-dcc6-4b15-b36d-e527e4a966f4] file=pasted_email.eml
+2026-05-18 16:12:56 | INFO | backend.services.analyzer:analyze_email:82 — Analysis [c16cd7b6-dcc6-4b15-b36d-e527e4a966f4] complete — score=0.000 verdict=Safe triage=safe
+2026-05-18 16:12:56 | INFO | backend.services.triage:save_triage_record:98 — Triage record saved: a21eca6e-22cf-4a57-8133-214bd5dccbb0 | verdict=Safe | score=0.000
+2026-05-18 16:13:30 | INFO | backend.main:lifespan:40 — AI Phishing Triage System — Shutting down
